@@ -37,3 +37,11 @@ build/cache_test
 The supplied submission client was missing its `submit_code` method. The
 method now posts the language and source to the existing submission endpoint
 and records the returned submission ID, as intended by its CLI.
+
+## Online judge result
+
+- Submission ID: 879610
+- Submitted implementation: commit 07c8195
+- Result: Accepted, 100/100
+- All eight groups passed, including performance and Valgrind checks.
+- Submissions used: 1 of 5.
